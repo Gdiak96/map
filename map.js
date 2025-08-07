@@ -1,5 +1,5 @@
 
-mapboxgl.accessToken = pk.eyJ1IjoieWlhbm5pc2RpYWsiLCJhIjoiY21lMXFpYnZqMGZtcDJpc2FmMjFtYW9oMyJ9.2x-RSyz4r22enN_U_p9MsA;
+mapboxgl.accessToken = 'pk.eyJ1IjoieWlhbm5pc2RpYWsiLCJhIjoiY21kb2xyd2t3MDM2bzJsczg3bzFmaHBjNSJ9.kRAVARCXI71RvON_jqLeEQ';
 
 const map = new mapboxgl.Map({
     container: 'map',
